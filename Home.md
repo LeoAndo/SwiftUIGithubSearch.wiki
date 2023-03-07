@@ -1,1 +1,1 @@
-Welcome to the SwiftUIGithubSearch wiki!
+# [architecture](https://github.com/LeoAndo/SwiftUIGithubSearch/wiki/architecture)
